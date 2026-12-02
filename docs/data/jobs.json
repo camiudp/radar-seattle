@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T22:59:29+00:00",
-  "today": "2026-11-30",
+  "generated_at": "2026-12-02T07:22:32+00:00",
+  "today": "2026-12-02",
   "regions": {
     "seattle": {
       "label": "Seattle"
@@ -40,7 +40,7 @@
       "ok": true,
       "ats": "ashby",
       "detected": "possible-finance",
-      "total": 5,
+      "total": 7,
       "error": null,
       "matched": 1
     },
