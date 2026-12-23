@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:18:53+00:00",
-  "today": "2026-12-22",
+  "generated_at": "2026-12-23T16:56:52+00:00",
+  "today": "2026-12-23",
   "regions": {
     "seattle": {
       "label": "Seattle"
@@ -40,7 +40,7 @@
       "ok": true,
       "ats": "ashby",
       "detected": "possible-finance",
-      "total": 8,
+      "total": 7,
       "error": null,
       "matched": 0
     },
@@ -76,7 +76,7 @@
       "detected": "augmodo",
       "total": 3,
       "error": null,
-      "matched": 1
+      "matched": 0
     },
     {
       "name": "Auger",
@@ -198,22 +198,5 @@
       "error": "No se pudo abrir careers_url (HTTPError)"
     }
   ],
-  "jobs": [
-    {
-      "id": "ab-augmodo-34eb5835-cc56-4f7c-a1b0-7da45b2da72d",
-      "title": "Software Engineer, Data Intelligence",
-      "url": "https://jobs.ashbyhq.com/augmodo/34eb5835-cc56-4f7c-a1b0-7da45b2da72d",
-      "company": "Augmodo",
-      "region": "seattle",
-      "location": "United States (Remote)",
-      "posted": "2026-09-18",
-      "first_seen": "2026-10-20",
-      "visa": {
-        "status": "yellow",
-        "reason": "El aviso no menciona visas",
-        "quote": null
-      },
-      "description": "ABOUT AUGMODO\n\nAugmodo is building the \"operating system for the physical shelf.\" We use spatial computing and wearable AI to provide real-time, store-level insights that were previously impossible to capture. We are moving fast, and our data needs to move even faster—while remaining hyper-accurate.\n\n\n\n\nTHE CHALLENGE\n\nWe are looking for a Software Engineer to own the logic behind our Spatial Data Ingestion & Conflation Engine. You will build the pipelines that take raw, complex data from the edge and transform it into high-fidelity insights for our customers. This role is about precision at scale: ensuring that when a brand or retailer looks at our data, it is versioned, reliable, and \"production-ready.\"\n\n\n\n\nKEY RESPONSIBILITIES\n\n - Build Staged Pipelines: Design and maintain versioned data pipelines that handle the ingestion and conflation of complex retail data (e.g., matching computer vision detections to master product catalogs).\n\n - High-Fidelity Output: Ensure that data outputs surfaced to consumer-facing dashboards meet a high quality bar for accuracy and reliability.\n\n - Hybrid AI Strategy: Implement a \"right tool for the job\" approach—building robust rules-based normalization and RegEx logic for bounded tasks, while strategically integrating LLMs to solve high-complexity data matching and entity resolution.\n\n - Scale & Cost Management: Architect solutions that are mindful of the massive scale of retail environments, ensuring AI integrations are cost-effective and performant.\n\n - Versioned Data Evolution: Manage the lifecycle of data schema and pipeline logic to allow for rapid iteration without breaking downstream consumer insights.\n\n\nREQUIRED QUALIFICATIONS\n\n - The \"Data Plumber\" Mindset: Extensive experience building reliable, staged pipelines for complex ingestion tasks.\n\n - Entity Resolution & Conflation: You have experience merging disparate, messy data sources into a unified \"Golden Record.\"\n\n - Pragmatic AI Experience: You are comfortable with LLMs and prompt engineering but remain skeptical enough to know when a simple regex or bounded heuristic is the better engineering choice.\n\n - Engineering Rigor: You believe in versioning everything—from your code to your data schemas.\n\n\nBONUS POINTS\n\n - Physical Product Domain: Experience in retail, logistics, or supply chain (handling SKUs, UPCs, and physical inventory data).\n\n - Spatial Data: Experience working with data that has a physical or geographic component (GIS, LIDAR, or Computer Vision metadata).\n\n\nAugmodo offers benefits inclusive of medical, dental, vision and 401k\n\nThe salary range for this role is $150,000 - 200,000 USD +equity\n\nAugmodo is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees regardless of race, color, religion, sex, sexual orientation, gender identity, national origin, veteran, or disability status."
-    }
-  ]
+  "jobs": []
 }
