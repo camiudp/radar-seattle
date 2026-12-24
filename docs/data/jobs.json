@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T16:56:52+00:00",
-  "today": "2026-12-23",
+  "generated_at": "2026-12-24T16:54:44+00:00",
+  "today": "2026-12-24",
   "regions": {
     "seattle": {
       "label": "Seattle"
@@ -74,7 +74,7 @@
       "ok": true,
       "ats": "ashby",
       "detected": "augmodo",
-      "total": 3,
+      "total": 2,
       "error": null,
       "matched": 0
     },
